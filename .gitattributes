@@ -1,0 +1,3 @@
+# Keep file digests stable on Windows, Linux and macOS.
+* -text
+*.npz binary
