@@ -1,0 +1,3 @@
+dtd 25 episodes, grid choices, paired labels, repeats, summaries OK. CPU FP64 minus GPU FP32 correct counts: {'Z': 0, 'T': 0, 'A': 0, 'B': 0, 'C': 0, 'D': 0}
+pets 25 episodes, grid choices, paired labels, repeats, summaries OK. CPU FP64 minus GPU FP32 correct counts: {'Z': 0, 'T': 0, 'A': 0, 'B': 0, 'C': 0, 'D': 0}
+caltech 25 episodes, grid choices, paired labels, repeats, summaries OK. CPU FP64 minus GPU FP32 correct counts: {'Z': 0, 'T': 0, 'A': 0, 'B': 0, 'C': 0, 'D': 0}
